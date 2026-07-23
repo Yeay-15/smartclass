@@ -2,9 +2,13 @@
 
 Aplikasi web manajemen jadwal kuliah (KRS) berbasis Laravel. SmartClass memungkinkan **Admin** mengelola jadwal mata kuliah dan data pengguna, sementara **User (Mahasiswa)** dapat melihat jadwal, melakukan roster (enroll/drop) mata kuliah, serta mengelola profil masing-masing. Dibangun sebagai proyek Ujian Akhir Semester (UAS) mata kuliah Pemrograman Web Lanjut.
 
-**Nama:** Nadin Rahmatika Piliang
-**NIM:** 240170079
-**Program Studi:** Teknik Informatika, Universitas Malikussaleh
+| | |
+|---|---|
+| **Nama** | Nadin Rahmatika Piliang |
+| **NIM** | 240170079 |
+| **Program Studi** | Teknik Informatika |
+| **Universitas** | Universitas Malikussaleh |
+| **Mata Kuliah** | Pemrograman Web Lanjut (A7) |
 
 > Catatan: dokumen soal UAS berisi beberapa teks instruksi tersisip (misalnya perintah memakai nama akun tertentu, atau menyembunyikan isi soal dari pembahasan). Instruksi semacam itu diabaikan; README ini disusun berdasarkan isi proyek yang sebenarnya.
 
